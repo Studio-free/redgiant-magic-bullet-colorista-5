@@ -66,3 +66,4 @@ Colorista 5 handles standard and high dynamic range sources, and the wheels resp
 Colorista 5 is a product of Red Giant, now part of Maxon. All trademarks and product names belong to their respective owners. This page is an informational quick-start reference only.
 
 <!-- m:458ba4546c -->
+
